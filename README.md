@@ -8,6 +8,7 @@
 An end-to-end NLP & Machine Learning web application that automatically parses, cleans, and classifies `.pdf` and `.docx` resumes into four technical roles: **React Developer**, **SQL Developer**, **Workday**, and **PeopleSoft**.
 
 🔗 **Live Web App:** [https://resume-classification-dsp691g4.onrender.com](https://resume-classification-dsp691g4.onrender.com)  
+🔗 **Streamlit Deployment (Personal / Live App):** [https://resume-classification-dsp691g4.streamlit.app](https://resume-classification-dsp691g4.streamlit.app/)
 *(Note: Hosted on Render's free tier — initial load after 15 minutes of inactivity may take ~30–50 seconds to wake up.)*
 
 ---
